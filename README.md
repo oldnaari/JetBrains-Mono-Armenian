@@ -5,9 +5,13 @@
   </picture>
 </p>
 
-A set of Armenian glyphs designed to match JetBrains Mono.
+## Features
 
-To match it closely, the letters reuse parts of JetBrains Mono's own glyphs wherever possible.
+### Stylistic Compatibility with JetBrains Mono.
+
+We designed the Armenian Glyphs to stylistically match the glyphs that already exist in JetBrains Mono.
+We achieved this by constructing the new glyphs only using the same parts that JetBrains uses for their glyphs.
+
 
 <p align="center">
   <picture>
@@ -16,10 +20,10 @@ To match it closely, the letters reuse parts of JetBrains Mono's own glyphs wher
   </picture>
 </p>
 
-Like JetBrains Mono, it supports:
-
-* Italic
-* Variable weight, from Thin to ExtraBold
+### Variable Weight and Italic
+As we made Armenian Glyphs by reusing parts from JetBrains Mono:
+- Our glyphs also support variable weight + italic. 
+- For each weight the thickness of Armenian glyphs matches the weight of the rest of JetBrains Mono by design.
 
 <p align="center">
   <picture>
@@ -28,6 +32,7 @@ Like JetBrains Mono, it supports:
   </picture>
 </p>
 
+### Ligature for "ու"
 The Armenian letter ու, for the sound "u", is made of two characters: ո and ւ.
 To make reading flow better, the font joins them into a ligature.
 
@@ -57,11 +62,17 @@ Two folders hold other versions:
 
 ## Nerd Fonts
 
-Use a Nerd Font for icons in your terminal? You can add the same icons to this font with Nerd Fonts' own [font patcher](https://github.com/ryanoasis/nerd-fonts#font-patcher).
-Patch the files in `static/`, one per weight: the patcher turns a variable font into Regular only.
-The ու ligature survives patching.
+Do you use Nerd Font for icons in your terminal? You can use one of those options to make this font work with NerdFonts.
 
-Or keep this font as it is and take the icons from Nerd Fonts' Symbols Only font through [font fallback](https://github.com/ryanoasis/nerd-fonts#option-7-font-fallback).
+### Option 1: Patcher
+You can use Nerd Fonts' own [font patcher](https://github.com/ryanoasis/nerd-fonts#font-patcher) to add the same icons to this font.
+
+As the patcher turns a variable font into Regular only, you will need to provide fonts for different weights/formattings manually.
+
+We have them precomputed in `static/`.
+
+### Option 2: Fallback
+ keep this font as it is and take the icons from Nerd Fonts' Symbols Only font through [font fallback](https://github.com/ryanoasis/nerd-fonts#option-7-font-fallback).
 
 ## License
 
