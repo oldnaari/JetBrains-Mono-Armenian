@@ -5,6 +5,12 @@
   </picture>
 </p>
 
+> [!TIP]
+> **Like the font? Star this repo ⭐**
+>
+> We plan to offer these Armenian letters to JetBrains Mono itself.
+> Your star shows JetBrains that people want them.
+
 ## Features
 
 ### Stylistic Compatibility with JetBrains Mono.
